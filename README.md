@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @aselsukova
-- 👀 I’m interested in bioinformatics, cell biology & 3D-organisation of chromatin
-- 🌱 I’m currently learning at Novosibirsk State University, Russia (heart of Siberia)
-- 💞️ I’m looking to collaborate on everyone who interested in predicting 3D-genome
-- 📫 a.elsukova@g.nsu.ru
-
-<!---
-aselsukova/aselsukova is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👋 Hi, I'm Alina
+- 🔎 Product researcher in EdTech moving into QA automation
+- 🧪 Learning: Python + pytest, REST API testing, SQL, Kafka basics
+- 🧬 Background: bioinformatics at Novosibirsk State University (Python, R)
+- 📫 a.elsukova@alumni.nsu.ru
